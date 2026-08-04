@@ -1,1 +1,1 @@
-# NLP-Evaluation
+Unigram: both sentences receive probability 0.018 because amazing and boring have the same unigram frequency. Bigram with Laplace smoothing: both sentences receive probability approximately 0.0100446 because the shared transitions are identical and feels→amazing and feels→boring have equal counts. Thus, with this training corpus, the model has no statistical reason to prefer one sentence over the other.
